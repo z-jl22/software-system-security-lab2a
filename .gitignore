@@ -1,0 +1,11 @@
+# macOS 访达生成的文件
+.DS_Store
+
+# Python 字节码
+__pycache__/
+*.pyc
+
+# 运行 exp、gdb 时可能产生的文件
+core
+core.*
+peda-session-*.txt
